@@ -1,0 +1,10 @@
+{
+  "name":"Threadlab Polo Studio",
+  "short_name":"Threadlab",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"standalone",
+  "theme_color":"#4b45de",
+  "background_color":"#eef0f4",
+  "icons":[{"src":"./icon.svg","type":"image/svg+xml","sizes":"any","purpose":"any"}]
+}

@@ -2,7 +2,7 @@
 
 A browser-based polo designer for the Cyber Threat Intelligence Analysis uniform.
 
-This is the development branch. [Download the v2.0 ZIP](https://github.com/jsodm1/threadlab/archive/refs/heads/v2.0.zip), extract it, then open `index.html` in Chrome or Edge. The [existing website](https://jsodm1.github.io/threadlab/) runs the separate `gh-pages` branch.
+[Open Threadlab 2.0](https://jsodm1.github.io/threadlab/) to design a polo online. For offline use, [download the ZIP](https://github.com/jsodm1/threadlab/archive/refs/heads/main.zip), extract it and open `index.html` in Chrome or Edge.
 
 ## Try the editor
 
